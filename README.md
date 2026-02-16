@@ -38,7 +38,7 @@ NOMBRE: Alexis Leopoldo Valdivia Peralta.
 
 # INVESTIGACIÓN
 
-##FUNCIONAMIENTO DE LAS RAMAS EN GIT
+## FUNCIONAMIENTO DE LAS RAMAS EN GIT
 
 El funcionamiento de las ramas en Git es uno de los conceptos más importantes para el desarrollo de software moderno, porque permite trabajar en diferentes versiones de un proyecto sin afectar el código principal.
 
