@@ -1,4 +1,4 @@
-#PORTAFOLIO DESARROLLO DE APLICACIONES MOVILES. 
+# PORTAFOLIO DESARROLLO DE APLICACIONES MOVILES. 
 
 NOMBRE: Alexis Leopoldo Valdivia Peralta.
 
@@ -410,10 +410,4 @@ El ingeniero Fred Brooks explicó este fenómeno en su libro The Mythical Man-Mo
 
 En la práctica, muchas empresas tecnológicas, como Amazon, promueven equipos pequeños y autónomos. Su filosofía del “Two Pizza Team” sugiere que un equipo ideal debe estar compuesto por aproximadamente 6 a 8 personas, lo suficiente para mantener agilidad, comunicación clara y responsabilidad compartida.
 
-
-# TABLA DE CONTENIDO
-
-[TOCM]
-
-[TOC]
 
